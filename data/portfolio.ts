@@ -6,7 +6,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/kamran-arshad-227560274/",
   github:
     "https://github.com/Kamran632?tab=overview&from=2024-12-01&to=2024-12-31",
-  cv: "#",
+  cv: "/Kamran_Arshad_CV.pdf",
 };
 
 export type Project = {
@@ -34,7 +34,7 @@ export const projects: Project[] = [
     kind: "Finance website with AI chatbot",
     desc: "Next.js frontend on a Strapi backend with an AI chatbot for visitors. Delivered a week ahead of a two-month deadline.",
     tags: ["Next.js", "TypeScript", "Strapi", "Tailwind"],
-    live: "#",
+    live: "https://www.blairallen.com",
     code: "#",
   },
   {
@@ -42,7 +42,7 @@ export const projects: Project[] = [
     kind: "E-commerce platform",
     desc: "50+ pages with Stripe payments, HubSpot CRM, Resend email automation and Google Maps for location features.",
     tags: ["React", "Strapi", "MongoDB", "Stripe"],
-    live: "#",
+    live: "https://smartspray.io/",
     code: "#",
   },
   {
@@ -50,7 +50,7 @@ export const projects: Project[] = [
     kind: "Exam and attendance portal",
     desc: "30+ pages including an admin dashboard for online exams, attendance, results and past papers.",
     tags: ["Next.js", "Nest.js", "TypeScript"],
-    live: "#",
+    live: "https://www.parikshagruh.com/login",
     code: "#",
   },
   {
