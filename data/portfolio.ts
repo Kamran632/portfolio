@@ -4,8 +4,7 @@ export const profile = {
   email: "kamranarshad3689@gmail.com",
   phone: "+92-307-9960816",
   linkedin: "https://www.linkedin.com/in/kamran-arshad-227560274/",
-  github:
-    "https://github.com/Kamran632?tab=overview&from=2024-12-01&to=2024-12-31",
+  github: "https://github.com/Kamran632",
   cv: "/Kamran_Arshad_CV.pdf",
 };
 
@@ -14,10 +13,19 @@ export type Project = {
   kind: string;
   desc: string;
   tags: string[];
-  live: string;
-  code: string;
+  live: string; // real https link, or "#" to show the "live soon / expired" page
+  code: string; // real https link, or "#" to show the "private repository" page
+  liveStatus?: "soon" | "expired"; // only used when live is "#"
   featured?: boolean;
 };
+
+// URL-friendly id used for /projects/<slug>/code and /projects/<slug>/live
+export const slug = (t: string) =>
+  t
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+export const isReal = (u: string) => /^https?:\/\//.test(u);
 
 export const projects: Project[] = [
   {
@@ -59,6 +67,7 @@ export const projects: Project[] = [
     desc: "Led the frontend: 50+ pages, fewer runtime errors and faster loads through pagination and solid error handling.",
     tags: ["Next.js", "Node.js", "MongoDB"],
     live: "#",
+    liveStatus: "expired",
     code: "#",
   },
   {
@@ -75,6 +84,7 @@ export const projects: Project[] = [
     desc: "React frontend, Node.js APIs and a secured admin dashboard so the client can edit content, deployed by hand on a VPS.",
     tags: ["React", "Node.js", "MongoDB", "VPS"],
     live: "#",
+    liveStatus: "expired",
     code: "#",
   },
 ];
